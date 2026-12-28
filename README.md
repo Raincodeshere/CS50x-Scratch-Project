@@ -1,4 +1,4 @@
-# CS50x-Scatch-Project
+# CS50x-Scratch-Project
 Fun egg game !! 
 🎮 Click on link to play the game live on Scratch!
 https://scratch.mit.edu/projects/1323820750 
